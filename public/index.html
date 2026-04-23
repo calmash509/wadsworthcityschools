@@ -120,5 +120,9 @@
 		<script src="register-sw.js"></script>
 		<script src="search.js"></script>
 		<script src="index.js"></script>
+		<script type="module">
+			import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@2/+esm';
+			inject();
+		</script>
 	</body>
 </html>
